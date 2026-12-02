@@ -10,6 +10,8 @@ pub enum AudioParameter {
     Volume = 2,
     /// Adjust the playback speed multiplier.
     Speed = 3,
+    /// Seek forward relative to the current position, in seconds.
+    Seek = 4,
 }
 
 impl TryFrom<i32> for AudioParameter {
@@ -21,6 +23,7 @@ impl TryFrom<i32> for AudioParameter {
             1 => Ok(Self::Pause),
             2 => Ok(Self::Volume),
             3 => Ok(Self::Speed),
+            4 => Ok(Self::Seek),
             _ => Err("Unknown audio parameter code."),
         }
     }

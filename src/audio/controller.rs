@@ -64,6 +64,15 @@ impl Controller {
         self.set_controller_parameter(AudioParameter::Speed, multiplier)
     }
 
+    /// Seek the sound forward by `offset` relative to its current position.
+    ///
+    /// Not all sounds support seeking (e.g. ones not backed by a seekable
+    /// decoder, or composite sounds like a list or simultaneous group); on
+    /// those this is silently ignored.
+    pub fn seek_forward(&self, offset: std::time::Duration) {
+        self.set_controller_parameter(AudioParameter::Seek, offset.as_secs_f32())
+    }
+
     /// Stop the sound immediately.
     ///
     /// A stopped sound can not be restarted. Waiting controllers will receive
