@@ -36,6 +36,7 @@ pub struct LanguageTag {
 impl LanguageTag {
     pub(crate) const US_ENGLISH: LanguageTag = LanguageTag::new_panics("en-US");
     pub(crate) const BR_PORTUGUESE: LanguageTag = LanguageTag::new_panics("pt-BR");
+    pub(crate) const FR_FRENCH: LanguageTag = LanguageTag::new_panics("fr-FR");
 
     /// Create a [`LanguageTag`] from the content of `tag`.
     /// A [`LanguageTag`] is similar to the IETF BCP 47 standard.
@@ -126,6 +127,12 @@ impl LanguageTag {
     #[must_use]
     pub const fn portuguese() -> Self {
         Self::BR_PORTUGUESE
+    }
+
+    /// Returns the fr-FR [`LanguageTag`].
+    #[must_use]
+    pub const fn french() -> Self {
+        Self::FR_FRENCH
     }
 }
 
