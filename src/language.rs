@@ -43,7 +43,7 @@ impl LanguageTag {
     pub(crate) const CN_MANDARIN: LanguageTag = LanguageTag::new_panics("zh-CN");
     pub(crate) const JP_JAPANESE: LanguageTag = LanguageTag::new_panics("ja-JP");
     pub(crate) const KR_KOREAN: LanguageTag = LanguageTag::new_panics("ko-KR");
-    pub(crate) const HN_HINDI: LanguageTag = LanguageTag::new_panics("hi-HN");
+    pub(crate) const IN_HINDI: LanguageTag = LanguageTag::new_panics("hi-IN");
 
     /// Create a [`LanguageTag`] from the content of `tag`.
     /// A [`LanguageTag`] is similar to the IETF BCP 47 standard.
@@ -178,10 +178,10 @@ impl LanguageTag {
         Self::KR_KOREAN
     }
 
-    /// Returns the hi-HN [`LanguageTag`].
+    /// Returns the hi-IN [`LanguageTag`].
     #[must_use]
     pub const fn hindi() -> Self {
-        Self::HN_HINDI
+        Self::IN_HINDI
     }
 }
 
