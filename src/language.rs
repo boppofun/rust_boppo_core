@@ -39,6 +39,7 @@ impl LanguageTag {
     pub(crate) const FR_FRENCH: LanguageTag = LanguageTag::new_panics("fr-FR");
     pub(crate) const ES_SPANISH: LanguageTag = LanguageTag::new_panics("es-ES");
     pub(crate) const IT_ITALIAN: LanguageTag = LanguageTag::new_panics("it-IT");
+    pub(crate) const DE_GERMAN: LanguageTag = LanguageTag::new_panics("de-DE");
 
     /// Create a [`LanguageTag`] from the content of `tag`.
     /// A [`LanguageTag`] is similar to the IETF BCP 47 standard.
@@ -147,6 +148,12 @@ impl LanguageTag {
     #[must_use]
     pub const fn italian() -> Self {
         Self::IT_ITALIAN
+    }
+
+    /// Returns the de-DE [`LanguageTag`].
+    #[must_use]
+    pub const fn german() -> Self {
+        Self::DE_GERMAN
     }
 }
 
